@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    tools:context=".FragmentA">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/gm_img_top_left"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_margin="16dp"
+            android:src="@drawable/gm_background"
+            android:scaleType="centerInside"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <EditText
+            android:id="@+id/gm_edit_salary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/gm_rounded_edittext"
+            android:hint="@string/gm_hint_salary"
+            android:inputType="numberDecimal"
+            android:textColorHint="#999999"
+            android:padding="12dp"
+            app:layout_constraintBottom_toTopOf="@id/gm_edit_rent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gm_img_top_left"
+            app:layout_constraintVertical_chainStyle="packed" />
+
+        <EditText
+            android:id="@+id/gm_edit_rent"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/gm_rounded_edittext"
+            android:hint="@string/gm_hint_rent"
+            android:inputType="numberDecimal"
+            app:layout_constraintBottom_toTopOf="@id/gm_edit_food"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gm_edit_salary" />
+
+        <EditText
+            android:id="@+id/gm_edit_food"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="@drawable/gm_rounded_edittext"
+            android:hint="@string/gm_hint_food"
+            android:inputType="numberDecimal"
+            app:layout_constraintBottom_toTopOf="@id/gm_btn_calculate"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gm_edit_rent" />
+
+        <Button
+            android:id="@+id/gm_btn_calculate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:background="@drawable/gm_button_selector"
+            android:backgroundTint="@null"
+            android:text="@string/gm_btn_calculate"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/gm_edit_food" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

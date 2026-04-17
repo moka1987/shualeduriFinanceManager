@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">ფინანსების მენეჯერი</string>
+    <string name="gm_hint_salary">ხელფასი</string>
+    <string name="gm_hint_rent">ქირა</string>
+    <string name="gm_hint_food">კვება</string>
+    <string name="gm_btn_calculate">გამოთვლა</string>
+    <string name="gm_label_salary">ხელფასი: %s</string>
+    <string name="gm_label_expenses">ჯამური ხარჯები: %s</string>
+    <string name="gm_label_balance">დარჩენილი ბალანსი: %s</string>
+    <string name="gm_label_savings_percent">დანაზოგის პროცენტი: %d%%</string>
+    <string name="gm_label_savings_amount">დანაზოგის თანხა: %s</string>
+    <string name="gm_identity_info">სახელი: გიორგი\nგვარი: მოქია\nდაბადების თარიღი: 16.09.1987</string>
+    <string name="gm_btn_back">უკან დაბრუნება</string>
+</resources>
